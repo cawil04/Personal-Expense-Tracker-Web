@@ -366,7 +366,7 @@ function editTransaction(id) {
 
     feedback.style.color = "#5145E8";
 
-    document.getElementById("add-transaction").scrollIntoView({
+    document.getElementById("transactions").scrollIntoView({
         behavior: "smooth"
     });
 
