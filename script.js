@@ -1,4 +1,3 @@
-
 const STORAGE_KEY = "expenseTrackerTransactions";
 const CURRENCY_KEY = "expenseTrackerCurrency";
 
